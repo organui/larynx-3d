@@ -38,8 +38,8 @@
   },
   "runtime": {
     "file": "larynx.glb",
-    "bytes": 5257920,
-    "sha256": "d07598a36e0177c0a1c87c28df145500d3e1766a9f02b58d003bd85e775202df"
+    "bytes": 1100124,
+    "sha256": "2b4d0d11410e3f3453fb308dd25f2088587bed3458355585740aecfc1a7c45fb"
   },
   "structures": [
     {
